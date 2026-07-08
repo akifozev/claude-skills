@@ -1,0 +1,6 @@
+# Sadece .kiro/skills klasörü push edilecek
+*
+!.gitignore
+!.kiro/
+!.kiro/skills/
+!.kiro/skills/**
